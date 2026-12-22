@@ -14,7 +14,16 @@ This is your workspace, with a few sample pages. Change them, or move them to th
 > [!yellow] 💡
 > Every page is a plain Markdown file in a git repository, so your notes still work without Betelgeuse.
 
-/
+<details>
+<summary>:::detailsSummary
+
+
+
+:::</summary>
+
+
+
+</details>
 
 Want to know more? Read [the guide](https://betelgeuse.pro/docs/).
 
