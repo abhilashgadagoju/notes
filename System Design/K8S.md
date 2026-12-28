@@ -72,4 +72,6 @@ If pod restarts new Ip address is assigned to the pod
 
    External service: Outside traffic can come and access ex for web server Ip
 
-   Internal service :  Outside traffic does not allow to access for DB Server.
+   Internal service :  Outside traffic does not allow to access for DB Server.  
+   
+4. Ingress : service Ip address for webserver looks like 191.10.9.250:8089 but you need [ibooma.com](http://ibooma.com) this can be achieved by ingress request comes to ingress it will resolve and sent to appropriate pod service
