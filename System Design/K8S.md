@@ -26,6 +26,10 @@ Kubernetes for diagram refer book and make it digital copy
 	
 ```
 
+
+
+/
+
 # Components 
 
 1. Node :  physical server or virtual machine   
