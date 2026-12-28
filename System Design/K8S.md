@@ -24,40 +24,6 @@ Kubernetes for diagram refer book and make it digital copy
 	|	Node 1			|	|		Node 2		|
 	---------------------------------	---------------------------------
 	
-
-
-
-
-
-
-
-
-
-
-K8s Architecture 
-----------------
-worker node:  pods are run on worker nodes. This worker node has three main processes
-1. Docker runtime: to run docker containers
-2. kubelet : it is used to provide interaction with both node and pods, to start pod, to stop, delete..etc,
-3. kube proxy: consider you have two servers, each server has a web app pod and a DB pod, when web app pod wants DB data then it calls DB service (db is ip of DB pod) now DB service by using kube proxy it redirects the request which is in same server DB pod to avoid network over head.
-
-Master node: pods are scheduled and managed by the master node,
-Master node has 4 main processes
-1. API Server : if you want to create (or) deploy a cluster then you need to interact with this API Server by UI of k8's dashboard, cmd like kubelet, k8's apis by code.
-
-- this apis server is only one entry point to cluster
-
-2. scheduler :  To schedule the pods on workers node decides based on many factors like, usage, load..etc,
-
-3. Controller manager : always keep checking pods are running or not, if not it tells the scheduler then it will again schedule the failed or Down pod.
-
-4. ETCD : its key value store, it contains complete metadata of the k8's cluster. if any pod is down or newly scheduled every info is available in this ETCD, it contains only cluster info
-
-If the client starts the pod the request goes to API server it will validate the request and sent to scheduler, the scheduler sent to worker to schedule a pod and updated ETCD
- Once initial scheduling is done then the controller manager keeps on checking if any pod fails, if fails then  it will be sent to scheduler and scheduler schedule new pod, and update ETCD.
-The controller manager is a health checker, If there is any issue it will update both the scheduler and ETCD
-
-
 ```
 
 # Components 
