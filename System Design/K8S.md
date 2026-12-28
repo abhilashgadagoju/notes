@@ -59,4 +59,4 @@ The controller manager is a health checker, If there is any issue it will update
 ```
 
 1. Node :  physical server or virtual machine 
-2.
+2. pod : smallest unit of k8's, abstraction over Containers one pod mostly equals one Container (mostly) you can do two containers also but mostly one pod equals one container
