@@ -74,7 +74,7 @@ Worker node:  pods are run on worker nodes. This worker node has three main pro
 
 1. Docker runtime: to run docker containers
 
-2. kubelet : it is used to provide interaction with both node and pods, to start pod, to stop, delete..etc,
+2. kubelet: it is used to provide interaction with both node and pods, to start pod, to stop, delete..etc,
 
 3. kube proxy: consider you have two servers, each server has a web app pod and a DB pod, when web app pod wants DB data then it calls DB service (db is ip of DB pod) now DB service by using kube proxy it redirects the request which is in same server DB pod to avoid network over head.
 
