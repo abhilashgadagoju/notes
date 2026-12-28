@@ -80,4 +80,12 @@ If pod restarts new Ip address is assigned to the pod
 
 6. Secrets: for username and password   
 
-7. Volumes: you can use named volume or S3 any other storage to store logs or db data etc
+7. Volumes: you can use named volume or S3 any other storage to store logs or db data etc  
+
+8. Deployment: its blueprint for pods i.e., how web server pods need to be created by replicating to make availability of application 
+
+   Ingress receives the web request and sends it to Service; service is permanent ip for pods, 
+
+   
+
+   now using deployment we are running two pods and two pods have the same ip ie, Services, whenever request received by service, it acts as load balancing and sends requests to anyone Pod among two pods.
