@@ -76,4 +76,6 @@ If pod restarts new Ip address is assigned to the pod
    
 4. Ingress : service Ip address for webserver looks like 191.10.9.250:8089 but you need [ibooma.com](http://ibooma.com) this can be achieved by ingress request comes to ingress it will resolve and sent to appropriate pod service  
 
-5. Config Map: It Contains URL of DB. or any Configuration to the pods are given in this file. if your Config has password, then use
+5. Config Map: It Contains URL of DB. or any Configuration to the pods are given in this file. if your Config has password, then use  
+
+6. secrets: for username and password
