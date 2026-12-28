@@ -90,6 +90,4 @@ If pod restarts new Ip address is assigned to the pod
 
    now using deployment we are running two pods and two pods have the same ip ie, Services, whenever request received by service, it acts as load balancing and sends requests to anyone Pod among two pods.  
    
-9.  Stateful set: now if you want DB pod to be replicated and connect to oracle or mongo db etc if two pods are reading and writing to same db there is a chance of data inconsistency to avoid this inconsistency and creating multiple pods stateful set is used  
-
-10.
+9.  Stateful set: now if you want DB pod to be replicated and connect to oracle or mongo db etc if two pods are reading and writing to same db there is a chance of data inconsistency to avoid this inconsistency and creating multiple pods stateful set is used
