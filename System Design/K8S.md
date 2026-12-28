@@ -58,12 +58,18 @@ If the client starts the pod the request goes to API server it will validate the
 The controller manager is a health checker, If there is any issue it will update both the scheduler and ETCD
 ```
 
-1. Node :  physical server or virtual machine 
+1. Node :  physical server or virtual machine   
+
 2. Pod : smallest unit of k8's, abstraction over Containers one pod mostly equals one Container (mostly) you can do two containers also but mostly one pod equals one container   
   
 Pod is abstraction over a container is required when you want to replicate, start, stop, delete the container you can do with k8's or kubctl  
   
 Each pod gets its own ip address.  
   
-If pod restarts new Ip address is assigned to the pod
-3.
+If pod restarts new Ip address is assigned to the pod  
+
+3. Service : To overcome a fixed ip address is given to the pod i.e., service 
+
+   External service: Outside traffic can come and access ex for web server Ip
+
+   Internal service :  Outside traffic does not allow to access for DB Server.
