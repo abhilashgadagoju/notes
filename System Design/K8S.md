@@ -66,3 +66,4 @@ Pod is abstraction over a container is required when you want to replicate, star
 Each pod gets its own ip address.  
   
 If pod restarts new Ip address is assigned to the pod
+3.
