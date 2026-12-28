@@ -26,13 +26,7 @@ Kubernetes for diagram refer book and make it digital copy
 	
 ```
 
-/
 
-
-
-```
-
-```
 
 # Components 
 
