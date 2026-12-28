@@ -56,7 +56,11 @@ Master node has 4 main processes
 If the client starts the pod the request goes to API server it will validate the request and sent to scheduler, the scheduler sent to worker to schedule a pod and updated ETCD
  Once initial scheduling is done then the controller manager keeps on checking if any pod fails, if fails then  it will be sent to scheduler and scheduler schedule new pod, and update ETCD.
 The controller manager is a health checker, If there is any issue it will update both the scheduler and ETCD
+
+
 ```
+
+# Components 
 
 1. Node :  physical server or virtual machine   
 
