@@ -58,4 +58,5 @@ If the client starts the pod the request goes to API server it will validate the
 The controller manager is a health checker, If there is any issue it will update both the scheduler and ETCD
 ```
 
-1. Node :  physical server or virtual machine
+1. Node :  physical server or virtual machine 
+2.
