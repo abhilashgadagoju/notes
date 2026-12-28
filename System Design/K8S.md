@@ -70,7 +70,7 @@ Deployment are for stateless web applications
 
 # Architecture
 
-worker node:  pods are run on worker nodes. This worker node has three main processes
+Worker node:  pods are run on worker nodes. This worker node has three main processes
 
 1. Docker runtime: to run docker containers
 
