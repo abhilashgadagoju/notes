@@ -74,4 +74,6 @@ If pod restarts new Ip address is assigned to the pod
 
    Internal service :  Outside traffic does not allow to access for DB Server.  
    
-4. Ingress : service Ip address for webserver looks like 191.10.9.250:8089 but you need [ibooma.com](http://ibooma.com) this can be achieved by ingress request comes to ingress it will resolve and sent to appropriate pod service
+4. Ingress : service Ip address for webserver looks like 191.10.9.250:8089 but you need [ibooma.com](http://ibooma.com) this can be achieved by ingress request comes to ingress it will resolve and sent to appropriate pod service  
+
+5. Config Map: It Contains URL of DB. or any Configuration to the pods are given in this file. if your Config has password, then use
