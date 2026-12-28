@@ -78,4 +78,6 @@ If pod restarts new Ip address is assigned to the pod
 
 5. Config Map: It Contains URL of DB. or any Configuration to the pods are given in this file. if your Config has password, then use  
 
-6. Secrets: for username and password
+6. Secrets: for username and password   
+
+7. Volumes: you can use named volume or S3 any other storage to store logs or db data etc
