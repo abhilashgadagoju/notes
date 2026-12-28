@@ -99,3 +99,7 @@ If pod restarts new Ip address is assigned to the pod
 Deployment are for stateless web applications
 
    Stateful sets are for state full applications like dbs
+
+
+
+# Architecture
