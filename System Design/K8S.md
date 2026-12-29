@@ -94,7 +94,7 @@ Master node has 4 main processes
 
 
 
-2. scheduler :  To schedule the pods on workers node decides based on many factors like, usage, load..etc,
+2. Scheduler :  To schedule the pods on workers node decides based on many factors like, usage, load..etc,
 
 
 
