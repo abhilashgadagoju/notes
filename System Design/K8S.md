@@ -29,9 +29,7 @@ Kubernetes for diagram refer book and make it digital copy
 
 
 
-```
-
-```
+![Screenshot 2026-12-30 at 10.55.12 AM](.assets/Screenshot2026-12-30at105512AM-1798608316863.png)
 
 
 
