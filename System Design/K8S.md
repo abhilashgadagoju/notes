@@ -72,13 +72,8 @@ Master node: pods are scheduled and managed by the master node,
 
 Master node has 4 main processes
 
-1. API Server : if you want to create (or) deploy a cluster then you need to interact with this API Server by UI of k8's dashboard, cmd like kubelet, k8's apis by code.
-
-
-
-- this apis server is only one entry point to cluster
-
-
+1. API Server : if you want to create (or) deploy a cluster then you need to interact with this API Server by UI of k8's dashboard, cmd like kubelet, k8's apis by code.  
+this apis server is only one entry point to cluster
 
 2. Scheduler :  To schedule the pods on workers node decides based on many factors like, usage, load..etc,
 3. Controller manager : always keep checking pods are running or not, if not it tells the scheduler then it will again schedule the failed or Down pod.
