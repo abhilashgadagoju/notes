@@ -24,9 +24,14 @@ Kubernetes for diagram refer book and make it digital copy
 	|	Node 1			|	|		Node 2		|
 	---------------------------------	---------------------------------
 	
+
 ```
 
-![]()
+
+
+/
+
+
 
 # Components
 
